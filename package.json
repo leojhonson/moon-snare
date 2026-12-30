@@ -1,0 +1,9 @@
+{
+  "name": "moon-snare",
+  "version": "1.0.0",
+  "description": "A sword dancer. A thief. A dragon with the moon between its teeth. A 48 second ink anime fight made from math.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "sheet": "node tools/charsheet.mjs", "draw": "node tools/draw.mjs" },
+  "dependencies": { "webgpu": "^0.6.2" }
+}
